@@ -1,0 +1,7 @@
+interface:
+  display_name: "去AI味界面审计"
+  short_description: "把AI生成的界面做减法：负向约束+扫描器+盲审红队"
+  default_prompt: "使用 $de-ai-slop-ui 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
